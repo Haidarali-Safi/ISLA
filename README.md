@@ -1,4 +1,4 @@
-# ISLA: Infrastructure Spectral Latent Atlas
+# ISLA: Infrastructure Spectral Latent Atlas 
 
 Code, trained models, data split and results of the paper "Infrastructure Spectral Latent Atlas for Queryable Reconstruction and Exploration of Structure Populations" (under review).
 
